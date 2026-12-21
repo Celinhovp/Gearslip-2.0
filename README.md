@@ -7,7 +7,9 @@ car's screen, in place of Android Auto. An Android Auto alternative built for ev
 
 [<img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="80">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/twinksoftware/gearslip)
 
-![Vela Maps navigating on the car screen, with the music player beside the map](docs/screenshots/navigation.png)
+### New layout
+
+![New layout: music player beside Vela Maps navigation](docs/screenshots/navigation.png)
 
 [![forthebadge](https://forthebadge.com/badges/compatibility-club-penguin.svg)](https://forthebadge.com)
 
@@ -49,14 +51,6 @@ Questions, ideas? [Join the discussion on Matrix](https://matrix.to/#/!mf0_mgBd5
 | Ask for a place, a song, or an app. | Pick a route. Each one shows its time and distance. |
 | ![DuckDuckGo open in Gearslip's web browser](docs/screenshots/web.png) | |
 | Browse the web while parked. | |
-
-### New layout: music alongside the map
-
-The updated car layout keeps the active map visible while the music player sits in a compact
-panel on the left. Album art, track and artist names, progress, and playback controls stay
-available without covering the route.
-
-![Gearslip's music panel beside the active map](docs/screenshots/music-map-layout.png)
 
 ## Features
 
