@@ -238,3 +238,16 @@ any of these companies. All other names belong to their owners.
 Gearslip belongs to Twink Software LLC and is licensed under AGPL-3.0; see [LICENSE](LICENSE).
 The LLC also sells a separate commercial license for private use outside the AGPL's terms; see
 [NOTICE.md](NOTICE.md).
+
+## Beta: phone app list
+
+This beta adds a selectable list of installed phone apps to the Gearslip launcher. Apps filed
+under a category no longer appear twice in the main grid. Tapping an app starts it with its
+normal Android launch intent; apps that expose Android Auto navigation or media services can
+also open through Gearslip's in-car map or media interface. Apps without those services may
+open on the phone, because Android Auto does not provide a native car screen for them.
+
+To build and publish a beta, push a tag such as `v0.5.5-beta.1`. GitHub Actions creates a
+prerelease with `Gearslip-release.apk` attached. The APK is unsigned unless the repository has
+a signing key configured; Android may require uninstalling an existing signed Gearslip before
+installing it.
