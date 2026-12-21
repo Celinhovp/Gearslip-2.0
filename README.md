@@ -50,6 +50,14 @@ Questions, ideas? [Join the discussion on Matrix](https://matrix.to/#/!mf0_mgBd5
 | ![DuckDuckGo open in Gearslip's web browser](docs/screenshots/web.png) | |
 | Browse the web while parked. | |
 
+### New layout: music alongside the map
+
+The updated car layout keeps the active map visible while the music player sits in a compact
+panel on the left. Album art, track and artist names, progress, and playback controls stay
+available without covering the route.
+
+![Gearslip's music panel beside the active map](docs/screenshots/music-map-layout.png)
+
 ## Features
 
 - **Navigation.** Gearslip hosts real map apps on the car screen. While you navigate, a big
